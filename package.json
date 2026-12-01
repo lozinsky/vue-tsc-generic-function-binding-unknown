@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "reproduce": "node scripts/reproduce.js"
+  },
+  "dependencies": {
+    "typescript": "5.9.3",
+    "vue": "3.5.26",
+    "vue-tsc-3311": "npm:vue-tsc@3.3.11",
+    "vue-tsc-3312": "npm:vue-tsc@3.3.12",
+    "vue-tsc-3314": "npm:vue-tsc@3.3.14"
+  }
+}
